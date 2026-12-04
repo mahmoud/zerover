@@ -1,6 +1,6 @@
 {
-  "gen_date": "2026-12-02T23:31:46.941931+00:00",
-  "gen_duration": 668.3396699428558,
+  "gen_date": "2026-12-04T02:41:28.100079+00:00",
+  "gen_duration": 599.9033977985382,
   "projects": [
     {
       "first_nonzv_release_api_commit_url": "https://api.github.com/repos/3proxy/3proxy/commits/f6963ea302bd01209dc94f8677c3dba9f3504b4e",
@@ -24,7 +24,7 @@
       "name": "3proxy",
       "release_count": 46,
       "release_count_zv": 39,
-      "star_count": 5637,
+      "star_count": 5641,
       "url": "https://github.com/z3APA3A/3proxy"
     },
     {
@@ -52,15 +52,15 @@
       "gh_url": "https://github.com/anthropics/anthropic-sdk-python",
       "is_zerover": false,
       "last_zv_release_version": "v0.125.0",
-      "latest_release_api_commit_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/commits/1922395ad21c10fe0a259479411901e3a1be1a95",
-      "latest_release_date": "2026-12-01T16:36:46Z",
-      "latest_release_link": "https://github.com/anthropics/anthropic-sdk-python/commit/1922395ad21c10fe0a259479411901e3a1be1a95",
-      "latest_release_tag": "v2.16.0",
-      "latest_release_version": "2.16.0",
+      "latest_release_api_commit_url": "https://api.github.com/repos/anthropics/anthropic-sdk-python/commits/002aeffc6647e6980d34c7107f71862017fd30ff",
+      "latest_release_date": "2026-12-03T18:29:14Z",
+      "latest_release_link": "https://github.com/anthropics/anthropic-sdk-python/commit/002aeffc6647e6980d34c7107f71862017fd30ff",
+      "latest_release_tag": "v2.17.0",
+      "latest_release_version": "2.17.0",
       "name": "Anthropic Python SDK",
-      "release_count": 256,
+      "release_count": 257,
       "release_count_zv": 220,
-      "star_count": 4134,
+      "star_count": 4142,
       "url": "https://github.com/anthropics/anthropic-sdk-python"
     },
     {
@@ -110,7 +110,7 @@
       "name": "Apache Kafka",
       "release_count": 315,
       "release_count_zv": 54,
-      "star_count": 34404,
+      "star_count": 34408,
       "url": "https://github.com/apache/kafka"
     },
     {
@@ -173,7 +173,7 @@
       "name": "BPF Compiler Collection (BCC)",
       "release_count": 49,
       "release_count_zv": 49,
-      "star_count": 22773,
+      "star_count": 22774,
       "url": "https://github.com/iovisor/bcc"
     },
     {
@@ -198,7 +198,7 @@
       "name": "Bitcoin",
       "release_count": 370,
       "release_count_zv": 258,
-      "star_count": 90805,
+      "star_count": 90845,
       "url": "https://github.com/bitcoin/bitcoin"
     },
     {
@@ -248,7 +248,7 @@
       "name": "Caddy",
       "release_count": 159,
       "release_count_zv": 47,
-      "star_count": 79870,
+      "star_count": 79927,
       "url": "https://github.com/caddyserver/caddy"
     },
     {
@@ -280,7 +280,7 @@
       "name": "Cataclysm: Dark Days Ahead",
       "reason": "Immensely popular cross-platform open-source game under continuous development for 6 years.",
       "release_count": 24,
-      "star_count": 13611,
+      "star_count": 13614,
       "url": "https://cataclysmdda.org"
     },
     {
@@ -330,7 +330,7 @@
       "name": "ClamAV Antivirus",
       "release_count": 223,
       "release_count_zv": 179,
-      "star_count": 7792,
+      "star_count": 7804,
       "url": "https://github.com/Cisco-Talos/clamav-devel"
     },
     {
@@ -349,7 +349,7 @@
       "name": "Colyseus",
       "release_count": 132,
       "release_count_zv": 132,
-      "star_count": 7618,
+      "star_count": 7624,
       "url": "https://github.com/colyseus/colyseus"
     },
     {
@@ -377,7 +377,7 @@
       "name": "CorsixTH",
       "release_count": 65,
       "release_count_zv": 65,
-      "star_count": 4763,
+      "star_count": 4764,
       "url": "https://corsixth.com"
     },
     {
@@ -402,7 +402,7 @@
       "name": "Cosmos-sdk",
       "release_count": 744,
       "release_count_zv": 549,
-      "star_count": 7095,
+      "star_count": 7096,
       "url": "https://github.com/cosmos/cosmos-sdk"
     },
     {
@@ -427,7 +427,7 @@
       "name": "Create",
       "release_count": 20,
       "release_count_zv": 14,
-      "star_count": 4649,
+      "star_count": 4654,
       "url": "https://createmod.net/"
     },
     {
@@ -486,7 +486,7 @@
       "name": "Datasette",
       "release_count": 191,
       "release_count_zv": 143,
-      "star_count": 11741,
+      "star_count": 11765,
       "url": "https://datasette.io/"
     },
     {
@@ -532,16 +532,16 @@
       "first_release_version": "0.8.0.2",
       "gh_url": "https://github.com/elm/compiler",
       "is_zerover": true,
-      "latest_release_api_commit_url": "https://api.github.com/repos/elm/compiler/commits/0b0d3f8d246033a219a7d5b10af42e24fac85749",
-      "latest_release_date": "2026-11-01T23:19:43Z",
-      "latest_release_link": "https://github.com/elm/compiler/commit/0b0d3f8d246033a219a7d5b10af42e24fac85749",
-      "latest_release_tag": "0.19.4-beta",
-      "latest_release_version": "0.19.4-beta",
+      "latest_release_api_commit_url": "https://api.github.com/repos/elm/compiler/commits/f5406f6eb1b321270b9f9e7a868c42860a6fb30d",
+      "latest_release_date": "2026-12-02T13:11:21Z",
+      "latest_release_link": "https://github.com/elm/compiler/commit/f5406f6eb1b321270b9f9e7a868c42860a6fb30d",
+      "latest_release_tag": "0.19.4",
+      "latest_release_version": "0.19.4",
       "name": "Elm Language",
       "reason": "Two years ago, wrote, Elm 0.19.1 will be stable for quite some time. Also, Enforces SemVer at a package level, does not follow it itself.",
       "release_count": 29,
       "release_count_zv": 29,
-      "star_count": 7949,
+      "star_count": 7950,
       "url": "https://github.com/elm/compiler"
     },
     {
@@ -570,7 +570,7 @@
       "name": "Excalidraw",
       "release_count": 21,
       "release_count_zv": 21,
-      "star_count": 136775,
+      "star_count": 136868,
       "url": "https://github.com/excalidraw/excalidraw/"
     },
     {
@@ -637,15 +637,15 @@
       "first_release_version": "0.1.11",
       "gh_url": "https://github.com/fastapi/fastapi",
       "is_zerover": true,
-      "latest_release_api_commit_url": "https://api.github.com/repos/fastapi/fastapi/commits/05e6df7e906c3decba377c37548019973f40bf15",
-      "latest_release_date": "2026-11-18T19:13:45Z",
-      "latest_release_link": "https://github.com/fastapi/fastapi/commit/05e6df7e906c3decba377c37548019973f40bf15",
-      "latest_release_tag": "0.165.0",
-      "latest_release_version": "0.165.0",
+      "latest_release_api_commit_url": "https://api.github.com/repos/fastapi/fastapi/commits/1cdd87318767c3737a9d3afe8bea346f2892738a",
+      "latest_release_date": "2026-12-03T13:10:00Z",
+      "latest_release_link": "https://github.com/fastapi/fastapi/commit/1cdd87318767c3737a9d3afe8bea346f2892738a",
+      "latest_release_tag": "0.165.1",
+      "latest_release_version": "0.165.1",
       "name": "FastAPI",
-      "release_count": 359,
-      "release_count_zv": 359,
-      "star_count": 105199,
+      "release_count": 360,
+      "release_count_zv": 360,
+      "star_count": 105236,
       "url": "https://github.com/fastapi/fastapi"
     },
     {
@@ -670,7 +670,7 @@
       "name": "Flask",
       "release_count": 69,
       "release_count_zv": 25,
-      "star_count": 75240,
+      "star_count": 75042,
       "url": "https://github.com/pallets/flask"
     },
     {
@@ -695,7 +695,7 @@
       "name": "Flatpak",
       "release_count": 218,
       "release_count_zv": 89,
-      "star_count": 5136,
+      "star_count": 5135,
       "url": "https://github.com/flatpak/flatpak"
     },
     {
@@ -732,15 +732,15 @@
       "first_release_version": "0.1.0",
       "gh_url": "https://github.com/facebook/flow",
       "is_zerover": true,
-      "latest_release_api_commit_url": "https://api.github.com/repos/meta/flow/commits/e0a92e99f4294a3266258c6af1dedf70926f20df",
-      "latest_release_date": "2026-11-26T15:46:09Z",
-      "latest_release_link": "https://github.com/meta/flow/commit/e0a92e99f4294a3266258c6af1dedf70926f20df",
-      "latest_release_tag": "v0.343.0",
-      "latest_release_version": "0.343.0",
+      "latest_release_api_commit_url": "https://api.github.com/repos/meta/flow/commits/5ad7263993e8de9609e837662e7d014ccd80b3ff",
+      "latest_release_date": "2026-12-04T00:42:43Z",
+      "latest_release_link": "https://github.com/meta/flow/commit/5ad7263993e8de9609e837662e7d014ccd80b3ff",
+      "latest_release_tag": "v0.344.0",
+      "latest_release_version": "0.344.0",
       "name": "Flow",
-      "release_count": 489,
-      "release_count_zv": 489,
-      "star_count": 22326,
+      "release_count": 490,
+      "release_count_zv": 490,
+      "star_count": 22324,
       "url": "https://github.com/facebook/flow"
     },
     {
@@ -765,7 +765,7 @@
       "name": "Forge",
       "release_count": 142,
       "release_count_zv": 129,
-      "star_count": 5361,
+      "star_count": 5362,
       "url": "https://github.com/digitalbazaar/forge"
     },
     {
@@ -785,9 +785,9 @@
       "latest_release_tag": "26.3rc3",
       "latest_release_version": "26.3rc3",
       "name": "FreeCAD",
-      "release_count": 44,
+      "release_count": 45,
       "release_count_zv": 26,
-      "star_count": 35984,
+      "star_count": 36035,
       "url": "https://www.freecad.org/"
     },
     {
@@ -831,7 +831,7 @@
       "name": "Gephi",
       "release_count": 24,
       "release_count_zv": 24,
-      "star_count": 6717,
+      "star_count": 6718,
       "url": "https://github.com/gephi/gephi"
     },
     {
@@ -848,15 +848,15 @@
       "gh_url": "https://github.com/goreleaser/goreleaser",
       "is_zerover": false,
       "last_zv_release_version": "v0.184.0",
-      "latest_release_api_commit_url": "https://api.github.com/repos/goreleaser/goreleaser/commits/aafac3888c6ab78b5d10bc0014d7b311ba5aa944",
-      "latest_release_date": "2026-11-25T20:19:43Z",
-      "latest_release_link": "https://github.com/goreleaser/goreleaser/commit/aafac3888c6ab78b5d10bc0014d7b311ba5aa944",
-      "latest_release_tag": "v2.21.0-aafac388-nightly",
-      "latest_release_version": "2.21.0-aafac388-nightly",
+      "latest_release_api_commit_url": "https://api.github.com/repos/goreleaser/goreleaser/commits/a8075d451804d9a0d344188054e5fa29371272bd",
+      "latest_release_date": "2026-12-02T19:00:02Z",
+      "latest_release_link": "https://github.com/goreleaser/goreleaser/commit/a8075d451804d9a0d344188054e5fa29371272bd",
+      "latest_release_tag": "v2.21.0-a8075d45-nightly",
+      "latest_release_version": "2.21.0-a8075d45-nightly",
       "name": "GoReleaser",
-      "release_count": 605,
+      "release_count": 606,
       "release_count_zv": 468,
-      "star_count": 16171,
+      "star_count": 16178,
       "url": "https://github.com/goreleaser/goreleaser"
     },
     {
@@ -875,7 +875,7 @@
       "name": "GoodbyeDPI",
       "release_count": 30,
       "release_count_zv": 30,
-      "star_count": 28906,
+      "star_count": 28908,
       "url": "https://ntc.party/c/community-software/goodbyedpi"
     },
     {
@@ -919,7 +919,7 @@
       "name": "HTTPie",
       "release_count": 50,
       "release_count_zv": 30,
-      "star_count": 38806,
+      "star_count": 38813,
       "url": "https://github.com/jakubroztocil/httpie"
     },
     {
@@ -944,7 +944,7 @@
       "name": "HashiCorp Nomad",
       "release_count": 337,
       "release_count_zv": 148,
-      "star_count": 17136,
+      "star_count": 17137,
       "url": "https://github.com/hashicorp/nomad"
     },
     {
@@ -969,7 +969,7 @@
       "name": "HashiCorp Terraform",
       "release_count": 484,
       "release_count_zv": 195,
-      "star_count": 50466,
+      "star_count": 50482,
       "url": "https://github.com/hashicorp/terraform"
     },
     {
@@ -995,7 +995,7 @@
       "name": "HashiCorp Vault",
       "release_count": 481,
       "release_count_zv": 203,
-      "star_count": 36585,
+      "star_count": 36592,
       "url": "https://github.com/hashicorp/vault"
     },
     {
@@ -1037,7 +1037,7 @@
       "name": "Helmfile",
       "release_count": 398,
       "release_count_zv": 342,
-      "star_count": 5238,
+      "star_count": 5239,
       "url": "https://github.com/helmfile/helmfile"
     },
     {
@@ -1062,7 +1062,7 @@
       "name": "Home Assistant",
       "release_count": 1679,
       "release_count_zv": 686,
-      "star_count": 92688,
+      "star_count": 92704,
       "url": "https://github.com/home-assistant/home-assistant"
     },
     {
@@ -1206,7 +1206,7 @@
       "reason": "250k+ daily Docker pulls in 2021",
       "release_count": 106,
       "release_count_zv": 50,
-      "star_count": 65099,
+      "star_count": 65098,
       "url": "https://localstack.cloud"
     },
     {
@@ -1218,7 +1218,7 @@
       "latest_release_version": "0.272",
       "name": "MAME",
       "release_count": 304,
-      "star_count": 10775,
+      "star_count": 10772,
       "url": "https://github.com/mamedev/mame",
       "wp_url": "https://en.wikipedia.org/wiki/MAME"
     },
@@ -1238,7 +1238,7 @@
       "name": "Magic Wormhole",
       "release_count": 51,
       "release_count_zv": 51,
-      "star_count": 23134,
+      "star_count": 23136,
       "url": "https://github.com/warner/magic-wormhole"
     },
     {
@@ -1263,7 +1263,7 @@
       "name": "MechanicalSoup",
       "release_count": 28,
       "release_count_zv": 23,
-      "star_count": 4899,
+      "star_count": 4900,
       "url": "https://github.com/MechanicalSoup/MechanicalSoup"
     },
     {
@@ -1288,7 +1288,7 @@
       "name": "Meson Build System",
       "release_count": 209,
       "release_count_zv": 135,
-      "star_count": 6685,
+      "star_count": 6686,
       "url": "https://github.com/mesonbuild/meson"
     },
     {
@@ -1304,16 +1304,16 @@
       "first_release_version": "0.9-final",
       "gh_url": "https://github.com/metabase/metabase",
       "is_zerover": false,
-      "last_zv_release_version": "v0.66.0.1-beta",
+      "last_zv_release_version": "v0.66.0.2-beta",
       "latest_release_api_commit_url": "https://api.github.com/repos/metabase/metabase/commits/0a5091e9b78eaa86269de2a2a59226b33fd59602",
       "latest_release_date": "2025-01-09T22:51:12Z",
       "latest_release_link": "https://github.com/metabase/metabase/commit/0a5091e9b78eaa86269de2a2a59226b33fd59602",
       "latest_release_tag": "v1.52.5.x",
       "latest_release_version": "1.52.5.x",
       "name": "Metabase",
-      "release_count": 2332,
-      "release_count_zv": 1972,
-      "star_count": 50770,
+      "release_count": 2335,
+      "release_count_zv": 1975,
+      "star_count": 50783,
       "url": "https://www.metabase.com/"
     },
     {
@@ -1333,7 +1333,7 @@
       "reason": "Spiritual succesor of Tachiyomi. As such follows its versioning convention.",
       "release_count": 108,
       "release_count_zv": 108,
-      "star_count": 25853,
+      "star_count": 25887,
       "url": "https://mihon.app/"
     },
     {
@@ -1359,7 +1359,7 @@
       "reason": "Official kubernetes project with a logo, but no major release.",
       "release_count": 155,
       "release_count_zv": 52,
-      "star_count": 32285,
+      "star_count": 32286,
       "url": "https://github.com/kubernetes/minikube"
     },
     {
@@ -1370,15 +1370,15 @@
       "first_release_version": "0.8.8.3",
       "gh_url": "https://github.com/monero-project/monero",
       "is_zerover": true,
-      "latest_release_api_commit_url": "https://api.github.com/repos/monero-project/monero/commits/85f036ba7019cd36f08e8a38a27c37ea7b522618",
-      "latest_release_date": "2026-10-14T20:18:47Z",
-      "latest_release_link": "https://github.com/monero-project/monero/commit/85f036ba7019cd36f08e8a38a27c37ea7b522618",
-      "latest_release_tag": "v0.18.5.4",
-      "latest_release_version": "0.18.5.4",
+      "latest_release_api_commit_url": "https://api.github.com/repos/monero-project/monero/commits/618450bc6b3c9fc87f82156c9b6153f6af00b814",
+      "latest_release_date": "2026-12-03T16:12:35Z",
+      "latest_release_link": "https://github.com/monero-project/monero/commit/618450bc6b3c9fc87f82156c9b6153f6af00b814",
+      "latest_release_tag": "v0.18.5.5",
+      "latest_release_version": "0.18.5.5",
       "name": "Monero",
-      "release_count": 79,
-      "release_count_zv": 79,
-      "star_count": 11035,
+      "release_count": 80,
+      "release_count_zv": 80,
+      "star_count": 11037,
       "url": "https://getmonero.org"
     },
     {
@@ -1398,7 +1398,7 @@
       "reason": "Prominent launcher for maintaining multiple instances of MineCraft.",
       "release_count": 46,
       "release_count_zv": 46,
-      "star_count": 4706,
+      "star_count": 4707,
       "url": "https://multimc.org/"
     },
     {
@@ -1409,14 +1409,14 @@
       "first_release_version": "0.10.0",
       "gh_url": "https://github.com/MusicPlayerDaemon/MPD",
       "is_zerover": true,
-      "latest_release_api_commit_url": "https://api.github.com/repos/MusicPlayerDaemon/MPD/commits/e411a30052b1417523f8d9032ac9a69596ed098b",
-      "latest_release_date": "2026-11-25T19:18:53Z",
-      "latest_release_link": "https://github.com/MusicPlayerDaemon/MPD/commit/e411a30052b1417523f8d9032ac9a69596ed098b",
-      "latest_release_tag": "v0.25",
-      "latest_release_version": "0.25",
+      "latest_release_api_commit_url": "https://api.github.com/repos/MusicPlayerDaemon/MPD/commits/9ae6703aa16b6140016aec643beb7338c01a7cc8",
+      "latest_release_date": "2026-12-03T18:15:42Z",
+      "latest_release_link": "https://github.com/MusicPlayerDaemon/MPD/commit/9ae6703aa16b6140016aec643beb7338c01a7cc8",
+      "latest_release_tag": "v0.25.1",
+      "latest_release_version": "0.25.1",
       "name": "Music Player Daemon (mpd)",
-      "release_count": 215,
-      "release_count_zv": 215,
+      "release_count": 216,
+      "release_count_zv": 216,
       "star_count": 2831,
       "url": "https://www.musicpd.org/"
     },
@@ -1442,7 +1442,7 @@
       "name": "MyPy",
       "release_count": 118,
       "release_count_zv": 72,
-      "star_count": 20748,
+      "star_count": 20749,
       "url": "https://github.com/python/mypy"
     },
     {
@@ -1461,7 +1461,7 @@
       "name": "Neovim",
       "release_count": 63,
       "release_count_zv": 63,
-      "star_count": 104162,
+      "star_count": 104196,
       "url": "https://github.com/neovim/neovim"
     },
     {
@@ -1486,7 +1486,7 @@
       "name": "Nim",
       "release_count": 75,
       "release_count_zv": 24,
-      "star_count": 18410,
+      "star_count": 18416,
       "url": "https://github.com/nim-lang/Nim"
     },
     {
@@ -1536,7 +1536,7 @@
       "name": "Nuitka",
       "release_count": 484,
       "release_count_zv": 285,
-      "star_count": 15270,
+      "star_count": 15271,
       "url": "https://nuitka.net/"
     },
     {
@@ -1556,7 +1556,7 @@
       "reason": "Widely used throughout the PyData and Python scientific computing ecosystems.",
       "release_count": 245,
       "release_count_zv": 245,
-      "star_count": 11230,
+      "star_count": 11231,
       "url": "https://numba.pydata.org"
     },
     {
@@ -1575,7 +1575,7 @@
       "name": "Nushell",
       "release_count": 134,
       "release_count_zv": 134,
-      "star_count": 41263,
+      "star_count": 41286,
       "url": "https://www.nushell.sh"
     },
     {
@@ -1594,7 +1594,7 @@
       "name": "Onion",
       "release_count": 11,
       "release_count_zv": 11,
-      "star_count": 2086,
+      "star_count": 2087,
       "url": "https://github.com/davidmoreno/onion"
     },
     {
@@ -1632,7 +1632,7 @@
       "name": "OpenRC",
       "release_count": 155,
       "release_count_zv": 155,
-      "star_count": 1976,
+      "star_count": 1977,
       "url": "https://github.com/OpenRC/openrc"
     },
     {
@@ -1651,7 +1651,7 @@
       "name": "OpenRCT2",
       "release_count": 69,
       "release_count_zv": 69,
-      "star_count": 16642,
+      "star_count": 16649,
       "url": "https://openrct2.io/"
     },
     {
@@ -1664,7 +1664,7 @@
       "last_zv_release_version": "0.9.8n",
       "name": "OpenSSL",
       "release_count_zv": 51,
-      "star_count": 31606,
+      "star_count": 31618,
       "url": "https://github.com/openssl/openssl"
     },
     {
@@ -1677,7 +1677,7 @@
       "name": "OpenStreetMap API/website",
       "reason": "Open map data used almost anywhere there's a non-Google map.",
       "release_count": 14,
-      "star_count": 2909,
+      "star_count": 2910,
       "url": "https://openstreetmap.org/",
       "wp_url": "https://en.wikipedia.org/wiki/OpenStreetMap"
     },
@@ -1748,7 +1748,7 @@
       "name": "Pandas",
       "release_count": 187,
       "release_count_zv": 98,
-      "star_count": 50729,
+      "star_count": 50748,
       "url": "https://github.com/pandas-dev/pandas"
     },
     {
@@ -1767,7 +1767,7 @@
       "name": "Paper.js",
       "release_count": 71,
       "release_count_zv": 71,
-      "star_count": 15230,
+      "star_count": 15232,
       "url": "https://github.com/paperjs/paper.js"
     },
     {
@@ -1875,7 +1875,7 @@
       "name": "Pry",
       "release_count": 79,
       "release_count_zv": 79,
-      "star_count": 6838,
+      "star_count": 6837,
       "url": "https://github.com/pry/pry"
     },
     {
@@ -1901,7 +1901,7 @@
       "name": "Pure Data",
       "release_count": 13,
       "release_count_zv": 13,
-      "star_count": 2131,
+      "star_count": 2132,
       "url": "https://puredata.info/",
       "wp_url": "https://en.wikipedia.org/wiki/Pure_Data"
     },
@@ -1920,15 +1920,15 @@
       "gh_url": "https://github.com/pytorch/pytorch",
       "is_zerover": false,
       "last_zv_release_version": "v0.4.1",
-      "latest_release_api_commit_url": "https://api.github.com/repos/pytorch/pytorch/commits/d4ee9964b1273378e2892efd4df05cb903b3c003",
-      "latest_release_date": "2026-11-30T19:01:27Z",
-      "latest_release_link": "https://github.com/pytorch/pytorch/commit/d4ee9964b1273378e2892efd4df05cb903b3c003",
-      "latest_release_tag": "v2.16.0-rc1",
-      "latest_release_version": "2.16.0-rc1",
+      "latest_release_api_commit_url": "https://api.github.com/repos/pytorch/pytorch/commits/cc109da7f090842e5e044140f5f4c38d3f00bccd",
+      "latest_release_date": "2026-12-03T00:26:45Z",
+      "latest_release_link": "https://github.com/pytorch/pytorch/commit/cc109da7f090842e5e044140f5f4c38d3f00bccd",
+      "latest_release_tag": "v2.16.0-rc2",
+      "latest_release_version": "2.16.0-rc2",
       "name": "PyTorch",
-      "release_count": 328,
+      "release_count": 329,
       "release_count_zv": 17,
-      "star_count": 105917,
+      "star_count": 105945,
       "url": "https://github.com/pytorch/pytorch"
     },
     {
@@ -1966,7 +1966,7 @@
       "name": "PyVista",
       "release_count": 162,
       "release_count_zv": 162,
-      "star_count": 3891,
+      "star_count": 3893,
       "url": "https://docs.pyvista.org/"
     },
     {
@@ -2002,16 +2002,16 @@
       "gh_url": "https://github.com/Qiskit/qiskit",
       "is_zerover": false,
       "last_zv_release_version": "0.46.3",
-      "latest_release_api_commit_url": "https://api.github.com/repos/Qiskit/qiskit/commits/0c26a5a158c4d62b2b303a8c2f3c6eb2b14653b4",
-      "latest_release_date": "2026-11-05T11:57:13Z",
-      "latest_release_link": "https://github.com/Qiskit/qiskit/commit/0c26a5a158c4d62b2b303a8c2f3c6eb2b14653b4",
-      "latest_release_tag": "2.6.2",
-      "latest_release_version": "2.6.2",
+      "latest_release_api_commit_url": "https://api.github.com/repos/Qiskit/qiskit/commits/5a77f22e10645b4fde542b670a4f5922929e3de2",
+      "latest_release_date": "2026-12-03T13:51:37Z",
+      "latest_release_link": "https://github.com/Qiskit/qiskit/commit/5a77f22e10645b4fde542b670a4f5922929e3de2",
+      "latest_release_tag": "2.6.3",
+      "latest_release_version": "2.6.3",
       "name": "Qiskit",
       "reason": "Qiskit is the most popular quantum computing SDK according to Unitary Fund Quantum Open Source Software survey in 2022.",
-      "release_count": 176,
+      "release_count": 177,
       "release_count_zv": 114,
-      "star_count": 8012,
+      "star_count": 8017,
       "url": "https://qiskit.org/"
     },
     {
@@ -2081,7 +2081,7 @@
       "name": "React",
       "release_count": 174,
       "release_count_zv": 46,
-      "star_count": 252878,
+      "star_count": 252724,
       "url": "https://reactjs.org"
     },
     {
@@ -2092,15 +2092,15 @@
       "first_release_version": "0.1.0",
       "gh_url": "https://github.com/facebook/react-native",
       "is_zerover": true,
-      "latest_release_api_commit_url": "https://api.github.com/repos/react/react-native/commits/34d5b9a7105aa8746763f73c857b6eee889ccfee",
-      "latest_release_date": "2026-11-30T21:36:18Z",
-      "latest_release_link": "https://github.com/react/react-native/commit/34d5b9a7105aa8746763f73c857b6eee889ccfee",
-      "latest_release_tag": "v0.89.0-rc.4",
-      "latest_release_version": "0.89.0-rc.4",
+      "latest_release_api_commit_url": "https://api.github.com/repos/react/react-native/commits/a4d413acf8409b918b87b635f340d28ea1e43a9c",
+      "latest_release_date": "2026-12-03T11:13:00Z",
+      "latest_release_link": "https://github.com/react/react-native/commit/a4d413acf8409b918b87b635f340d28ea1e43a9c",
+      "latest_release_tag": "v0.89.0-rc.5",
+      "latest_release_version": "0.89.0-rc.5",
       "name": "React Native",
-      "release_count": 701,
-      "release_count_zv": 701,
-      "star_count": 127035,
+      "release_count": 702,
+      "release_count_zv": 702,
+      "star_count": 127040,
       "url": "https://github.com/facebook/react-native"
     },
     {
@@ -2120,7 +2120,7 @@
       "reason": "A free Windows-compatible Operating System",
       "release_count": 59,
       "release_count_zv": 71,
-      "star_count": 18614,
+      "star_count": 18621,
       "url": "https://www.reactos.org/"
     },
     {
@@ -2139,7 +2139,7 @@
       "name": "Ruff",
       "release_count": 438,
       "release_count_zv": 438,
-      "star_count": 51734,
+      "star_count": 51772,
       "url": "https://github.com/astral-sh/ruff"
     },
     {
@@ -2164,7 +2164,7 @@
       "name": "SciPy",
       "release_count": 187,
       "release_count_zv": 91,
-      "star_count": 15279,
+      "star_count": 15281,
       "url": "https://github.com/scipy/scipy"
     },
     {
@@ -2181,15 +2181,15 @@
       "gh_url": "https://github.com/returntocorp/semgrep",
       "is_zerover": false,
       "last_zv_release_version": "v0.123.0",
-      "latest_release_api_commit_url": "https://api.github.com/repos/semgrep/semgrep/commits/082ca45478ee4dcc4275d805c0325a7fcd509990",
-      "latest_release_date": "2026-11-24T18:13:40Z",
-      "latest_release_link": "https://github.com/semgrep/semgrep/commit/082ca45478ee4dcc4275d805c0325a7fcd509990",
-      "latest_release_tag": "v1.187.0",
-      "latest_release_version": "1.187.0",
+      "latest_release_api_commit_url": "https://api.github.com/repos/semgrep/semgrep/commits/009c04115dde67c5ebc25d35e19a00507067b7f2",
+      "latest_release_date": "2026-12-02T22:45:00Z",
+      "latest_release_link": "https://github.com/semgrep/semgrep/commit/009c04115dde67c5ebc25d35e19a00507067b7f2",
+      "latest_release_tag": "v1.188.0",
+      "latest_release_version": "1.188.0",
       "name": "Semgrep",
-      "release_count": 369,
+      "release_count": 370,
       "release_count_zv": 156,
-      "star_count": 18152,
+      "star_count": 18177,
       "url": "https://semgrep.dev/"
     },
     {
@@ -2208,7 +2208,7 @@
       "name": "Sodium",
       "release_count": 202,
       "release_count_zv": 202,
-      "star_count": 5874,
+      "star_count": 5875,
       "url": "https://github.com/CaffeineMC/sodium"
     },
     {
@@ -2233,7 +2233,7 @@
       "name": "Stellarium",
       "release_count": 55,
       "release_count_zv": 37,
-      "star_count": 10221,
+      "star_count": 10223,
       "url": "https://github.com/Stellarium/stellarium"
     },
     {
@@ -2296,7 +2296,7 @@
       "name": "Sway Window Manager",
       "release_count": 106,
       "release_count_zv": 41,
-      "star_count": 17580,
+      "star_count": 17588,
       "url": "https://github.com/swaywm/sway"
     },
     {
@@ -2321,7 +2321,7 @@
       "name": "TOML",
       "release_count": 11,
       "release_count_zv": 6,
-      "star_count": 20681,
+      "star_count": 20680,
       "url": "https://github.com/toml-lang/toml"
     },
     {
@@ -2347,7 +2347,7 @@
       "reason": "One of those forever in beta software even if it is used in critical infrastructure.",
       "release_count": 177,
       "release_count_zv": 166,
-      "star_count": 4580,
+      "star_count": 4583,
       "url": "https://docs.tacticalrmm.com"
     },
     {
@@ -2367,7 +2367,7 @@
       "reason": "A TeX distributon that has been version 0 since 2016",
       "release_count": 46,
       "release_count_zv": 46,
-      "star_count": 5275,
+      "star_count": 5276,
       "url": "https://tectonic-typesetting.github.io/"
     },
     {
@@ -2386,7 +2386,7 @@
       "name": "Teeworlds",
       "release_count": 22,
       "release_count_zv": 22,
-      "star_count": 2659,
+      "star_count": 2660,
       "url": "https://teeworlds.com/"
     },
     {
@@ -2424,7 +2424,7 @@
       "name": "Thanos",
       "release_count": 146,
       "release_count_zv": 146,
-      "star_count": 14300,
+      "star_count": 14302,
       "url": "https://thanos.io"
     },
     {
@@ -2444,7 +2444,7 @@
       "reason": "The only complete clipboard manager for the terminal.",
       "release_count": 25,
       "release_count_zv": 25,
-      "star_count": 5954,
+      "star_count": 5955,
       "url": "https://getclipboard.app/"
     },
     {
@@ -2481,7 +2481,7 @@
       "latest_release_version": "release_0_9_27",
       "name": "Tiny C Compiler",
       "release_count": 9,
-      "star_count": 3117,
+      "star_count": 3119,
       "url": "https://repo.or.cz/tinycc.git"
     },
     {
@@ -2500,7 +2500,7 @@
       "name": "Tor",
       "release_count": 515,
       "release_count_zv": 515,
-      "star_count": 5159,
+      "star_count": 5162,
       "url": "https://blog.torproject.org/"
     },
     {
@@ -2517,13 +2517,13 @@
       "gh_url": "https://github.com/typeorm/typeorm",
       "is_zerover": false,
       "last_zv_release_version": "0.3.31",
-      "latest_release_api_commit_url": "https://api.github.com/repos/typeorm/typeorm/commits/7a2707cb6a956db1e0c9d43e77ed00a324286f51",
-      "latest_release_date": "2026-11-12T12:05:11Z",
-      "latest_release_link": "https://github.com/typeorm/typeorm/commit/7a2707cb6a956db1e0c9d43e77ed00a324286f51",
-      "latest_release_tag": "1.1.3",
-      "latest_release_version": "1.1.3",
+      "latest_release_api_commit_url": "https://api.github.com/repos/typeorm/typeorm/commits/a68efbacdfceca3f2b76ffcbdf7de7c1ab8b09a5",
+      "latest_release_date": "2026-12-03T15:03:05Z",
+      "latest_release_link": "https://github.com/typeorm/typeorm/commit/a68efbacdfceca3f2b76ffcbdf7de7c1ab8b09a5",
+      "latest_release_tag": "1.1.4",
+      "latest_release_version": "1.1.4",
       "name": "TypeORM",
-      "release_count": 115,
+      "release_count": 116,
       "release_count_zv": 107,
       "star_count": 36689,
       "url": "http://typeorm.io/"
@@ -2544,7 +2544,7 @@
       "name": "Uncrustify",
       "release_count": 39,
       "release_count_zv": 39,
-      "star_count": 3080,
+      "star_count": 3082,
       "url": "http://uncrustify.sourceforge.net/"
     },
     {
@@ -2589,7 +2589,7 @@
       "reason": "Created by Microsoft and with almost 8 million installs, this is the standard extension you want if working with C or C++ in VS Code.",
       "release_count": 325,
       "release_count_zv": 108,
-      "star_count": 6190,
+      "star_count": 6191,
       "url": "https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools"
     },
     {
@@ -2627,7 +2627,7 @@
       "name": "Video Speed Controller",
       "release_count": 18,
       "release_count_zv": 18,
-      "star_count": 4490,
+      "star_count": 4492,
       "url": "https://chrome.google.com/webstore/detail/video-speed-controller/nffaoalbilbmmfgbnbgppjihopabppdk"
     },
     {
@@ -2644,15 +2644,15 @@
       "gh_url": "https://github.com/wekan/wekan",
       "is_zerover": false,
       "last_zv_release_version": "v0.99",
-      "latest_release_api_commit_url": "https://api.github.com/repos/wekan/wekan/commits/7ba10de7cac0e09047c390824a077daa423e6f2e",
-      "latest_release_date": "2026-12-02T19:04:21Z",
-      "latest_release_link": "https://github.com/wekan/wekan/commit/7ba10de7cac0e09047c390824a077daa423e6f2e",
-      "latest_release_tag": "v13.40",
-      "latest_release_version": "13.40",
+      "latest_release_api_commit_url": "https://api.github.com/repos/wekan/wekan/commits/e26c948455499b4bed85382488619b54d1112a6d",
+      "latest_release_date": "2026-12-03T22:13:11Z",
+      "latest_release_link": "https://github.com/wekan/wekan/commit/e26c948455499b4bed85382488619b54d1112a6d",
+      "latest_release_tag": "v13.43",
+      "latest_release_version": "13.43",
       "name": "Wekan",
-      "release_count": 1351,
+      "release_count": 1354,
       "release_count_zv": 99,
-      "star_count": 21184,
+      "star_count": 21185,
       "url": "https://github.com/wekan/wekan"
     },
     {
@@ -2678,7 +2678,7 @@
       "reason": "Depended on by Flask and many other web frameworks.",
       "release_count": 116,
       "release_count_zv": 64,
-      "star_count": 6891,
+      "star_count": 6889,
       "url": "https://github.com/pallets/werkzeug"
     },
     {
@@ -2740,7 +2740,7 @@
       "name": "Windows Terminal",
       "release_count": 185,
       "release_count_zv": 40,
-      "star_count": 105581,
+      "star_count": 105588,
       "url": "https://www.microsoft.com/en-ca/p/windows-terminal-preview/9n0dx20hk701"
     },
     {
@@ -2800,7 +2800,7 @@
       "name": "You-Get",
       "release_count": 154,
       "release_count_zv": 154,
-      "star_count": 56843,
+      "star_count": 56846,
       "url": "https://github.com/soimort/you-get"
     },
     {
@@ -2819,7 +2819,7 @@
       "name": "Zig",
       "release_count": 24,
       "release_count_zv": 24,
-      "star_count": 43532,
+      "star_count": 43553,
       "url": "https://ziglang.org"
     },
     {
@@ -2838,7 +2838,7 @@
       "name": "Zola",
       "release_count": 60,
       "release_count_zv": 60,
-      "star_count": 17636,
+      "star_count": 17641,
       "url": "https://www.getzola.org/"
     },
     {
@@ -2857,7 +2857,7 @@
       "name": "asdf",
       "release_count": 54,
       "release_count_zv": 54,
-      "star_count": 25641,
+      "star_count": 25640,
       "url": "https://github.com/asdf-vm/asdf"
     },
     {
@@ -2921,7 +2921,7 @@
       "name": "atlantis",
       "release_count": 169,
       "release_count_zv": 169,
-      "star_count": 9381,
+      "star_count": 9385,
       "url": "https://www.runatlantis.io/"
     },
     {
@@ -2965,7 +2965,7 @@
       "name": "axios",
       "release_count": 151,
       "release_count_zv": 72,
-      "star_count": 109520,
+      "star_count": 109528,
       "url": "https://github.com/axios/axios"
     },
     {
@@ -2984,7 +2984,7 @@
       "name": "bottle.py",
       "release_count": 88,
       "release_count_zv": 88,
-      "star_count": 8807,
+      "star_count": 8808,
       "url": "https://github.com/bottlepy/bottle"
     },
     {
@@ -3009,7 +3009,7 @@
       "name": "brick/math",
       "release_count": 80,
       "release_count_zv": 79,
-      "star_count": 2181,
+      "star_count": 2182,
       "url": "https://github.com/brick/math"
     },
     {
@@ -3026,9 +3026,9 @@
       "latest_release_tag": "0.34.1",
       "latest_release_version": "0.34.1",
       "name": "bup",
-      "release_count": 48,
-      "release_count_zv": 48,
-      "star_count": 7371,
+      "release_count": 49,
+      "release_count_zv": 49,
+      "star_count": 7374,
       "url": "https://github.com/bup/bup"
     },
     {
@@ -3053,7 +3053,7 @@
       "name": "cargo-audit",
       "release_count": 151,
       "release_count_zv": 108,
-      "star_count": 2003,
+      "star_count": 2004,
       "url": "https://rustsec.org/"
     },
     {
@@ -3072,7 +3072,7 @@
       "name": "ccls",
       "release_count": 38,
       "release_count_zv": 38,
-      "star_count": 4100,
+      "star_count": 4101,
       "url": "https://github.com/MaskRay/ccls"
     },
     {
@@ -3097,7 +3097,7 @@
       "name": "certbot",
       "release_count": 160,
       "release_count_zv": 83,
-      "star_count": 33355,
+      "star_count": 33354,
       "url": "https://github.com/certbot/certbot"
     },
     {
@@ -3162,7 +3162,7 @@
       "reason": "Official dependency management tool from Golang. To quote the first line of the readme, 'dep is safe for production use.'",
       "release_count": 13,
       "release_count_zv": 13,
-      "star_count": 12717,
+      "star_count": 12720,
       "url": "https://github.com/golang/dep"
     },
     {
@@ -3228,7 +3228,7 @@
       "name": "drone",
       "release_count": 129,
       "release_count_zv": 30,
-      "star_count": 39012,
+      "star_count": 39024,
       "url": "https://github.com/drone/drone"
     },
     {
@@ -3247,7 +3247,7 @@
       "name": "esbuild",
       "release_count": 438,
       "release_count_zv": 438,
-      "star_count": 40240,
+      "star_count": 40255,
       "url": "https://esbuild.github.io"
     },
     {
@@ -3272,7 +3272,7 @@
       "name": "fail2ban",
       "release_count": 114,
       "release_count_zv": 103,
-      "star_count": 19164,
+      "star_count": 19177,
       "url": "https://github.com/fail2ban/fail2ban"
     },
     {
@@ -3291,7 +3291,7 @@
       "name": "foreman",
       "release_count": 134,
       "release_count_zv": 134,
-      "star_count": 6165,
+      "star_count": 6164,
       "url": "https://github.com/ddollar/foreman"
     },
     {
@@ -3311,7 +3311,7 @@
       "reason": "fzf is probably the most famous terminal fuzzy finder",
       "release_count": 176,
       "release_count_zv": 176,
-      "star_count": 84744,
+      "star_count": 84785,
       "url": "https://github.com/junegunn/fzf"
     },
     {
@@ -3392,7 +3392,7 @@
       "name": "graphile-worker",
       "release_count": 68,
       "release_count_zv": 68,
-      "star_count": 2460,
+      "star_count": 2461,
       "url": "https://www.graphile.org/"
     },
     {
@@ -3442,7 +3442,7 @@
       "name": "httpbin",
       "release_count": 18,
       "release_count_zv": 17,
-      "star_count": 13640,
+      "star_count": 13641,
       "url": "https://github.com/postmanlabs/httpbin"
     },
     {
@@ -3461,7 +3461,7 @@
       "name": "hugo",
       "release_count": 388,
       "release_count_zv": 388,
-      "star_count": 90622,
+      "star_count": 90635,
       "url": "https://github.com/gohugoio/hugo"
     },
     {
@@ -3499,7 +3499,7 @@
       "name": "kubectx",
       "release_count": 24,
       "release_count_zv": 24,
-      "star_count": 20191,
+      "star_count": 20206,
       "url": "https://github.com/ahmetb/kubectx"
     },
     {
@@ -3518,7 +3518,7 @@
       "name": "lazygit",
       "release_count": 246,
       "release_count_zv": 246,
-      "star_count": 84248,
+      "star_count": 84283,
       "url": "https://github.com/jesseduffield/lazygit"
     },
     {
@@ -3544,7 +3544,7 @@
       "reason": "libc is one of the most popular libraries for Rust programming language providing bindings to platforms' system libraries.",
       "release_count": 196,
       "release_count_zv": 192,
-      "star_count": 2654,
+      "star_count": 2653,
       "url": "https://docs.rs/libc"
     },
     {
@@ -3563,7 +3563,7 @@
       "name": "mpv",
       "release_count": 89,
       "release_count_zv": 89,
-      "star_count": 38413,
+      "star_count": 38422,
       "url": "https://github.com/mpv-player/mpv"
     },
     {
@@ -3575,7 +3575,7 @@
       "is_zerover": false,
       "last_zv_release_version": "0.234.0",
       "name": "n8n",
-      "star_count": 212890,
+      "star_count": 213047,
       "url": "https://n8n.io/"
     },
     {
@@ -3594,7 +3594,7 @@
       "name": "nw.js",
       "release_count": 369,
       "release_count_zv": 369,
-      "star_count": 41139,
+      "star_count": 41137,
       "url": "https://github.com/nwjs/nw.js"
     },
     {
@@ -3632,7 +3632,7 @@
       "reason": "8 years under development, core part of many libraries, just got to 0.20.0",
       "release_count": 53,
       "release_count_zv": 44,
-      "star_count": 8919,
+      "star_count": 8920,
       "url": "https://github.com/theskumar/python-dotenv"
     },
     {
@@ -3657,7 +3657,7 @@
       "name": "pywinauto",
       "release_count": 35,
       "release_count_zv": 34,
-      "star_count": 6484,
+      "star_count": 6485,
       "url": "http://pywinauto.github.io/"
     },
     {
@@ -3696,7 +3696,7 @@
       "reason": "The most downloaded Rust crate",
       "release_count": 68,
       "release_count_zv": 90,
-      "star_count": 2171,
+      "star_count": 2189,
       "url": "https://rust-random.github.io/book/"
     },
     {
@@ -3715,7 +3715,7 @@
       "name": "restic",
       "release_count": 54,
       "release_count_zv": 54,
-      "star_count": 37636,
+      "star_count": 37663,
       "url": "https://restic.net/"
     },
     {
@@ -3740,7 +3740,7 @@
       "name": "rollup",
       "release_count": 888,
       "release_count_zv": 260,
-      "star_count": 26318,
+      "star_count": 26321,
       "url": "https://github.com/rollup/rollup"
     },
     {
@@ -3790,7 +3790,7 @@
       "name": "runc",
       "release_count": 90,
       "release_count_zv": 12,
-      "star_count": 13598,
+      "star_count": 13599,
       "url": "https://github.com/opencontainers/runc"
     },
     {
@@ -3810,7 +3810,7 @@
       "reason": "6+ years of history",
       "release_count": 67,
       "release_count_zv": 67,
-      "star_count": 8035,
+      "star_count": 8037,
       "url": "https://github.com/mozilla/sccache"
     },
     {
@@ -3855,7 +3855,7 @@
       "name": "scikit-learn",
       "release_count": 130,
       "release_count_zv": 90,
-      "star_count": 68447,
+      "star_count": 68463,
       "url": "https://github.com/scikit-learn/scikit-learn"
     },
     {
@@ -3874,7 +3874,7 @@
       "name": "seaborn",
       "release_count": 38,
       "release_count_zv": 38,
-      "star_count": 14132,
+      "star_count": 14135,
       "url": "https://seaborn.pydata.org/"
     },
     {
@@ -3931,7 +3931,7 @@
       "name": "sshuttle",
       "release_count": 29,
       "release_count_zv": 29,
-      "star_count": 13694,
+      "star_count": 13696,
       "url": "https://github.com/sshuttle/sshuttle"
     },
     {
@@ -3958,7 +3958,7 @@
       "latest_release_date": "2024-11-29",
       "latest_release_version": "0.171.0",
       "name": "three.js",
-      "star_count": 120093,
+      "star_count": 120217,
       "url": "https://threejs.org/"
     },
     {
@@ -3989,7 +3989,7 @@
       "name": "typst",
       "release_count": 27,
       "release_count_zv": 27,
-      "star_count": 57650,
+      "star_count": 57695,
       "url": "https://typst.app/"
     },
     {
@@ -4046,7 +4046,7 @@
       "name": "wkhtmltopdf",
       "release_count": 50,
       "release_count_zv": 50,
-      "star_count": 14541,
+      "star_count": 14542,
       "url": "https://wkhtmltopdf.org/"
     },
     {
@@ -4129,7 +4129,7 @@
       "name": "zeal",
       "release_count": 18,
       "release_count_zv": 18,
-      "star_count": 12905,
+      "star_count": 12907,
       "url": "https://github.com/zealdocs/zeal"
     },
     {
@@ -4140,15 +4140,15 @@
       "first_release_version": "0.1.0",
       "gh_url": "https://github.com/ajeetdsouza/zoxide",
       "is_zerover": true,
-      "latest_release_api_commit_url": "https://api.github.com/repos/ajeetdsouza/zoxide/commits/f84f9a3e1d16fabf3e34b199ec7d552993b41f29",
-      "latest_release_date": "2026-07-04T12:39:56Z",
-      "latest_release_link": "https://github.com/ajeetdsouza/zoxide/commit/f84f9a3e1d16fabf3e34b199ec7d552993b41f29",
-      "latest_release_tag": "v0.10.0",
-      "latest_release_version": "0.10.0",
+      "latest_release_api_commit_url": "https://api.github.com/repos/ajeetdsouza/zoxide/commits/155acd3c836306a662b02983e4b77bcfe3a5e9dd",
+      "latest_release_date": "2026-12-03T10:14:44Z",
+      "latest_release_link": "https://github.com/ajeetdsouza/zoxide/commit/155acd3c836306a662b02983e4b77bcfe3a5e9dd",
+      "latest_release_tag": "v0.11.0",
+      "latest_release_version": "0.11.0",
       "name": "zoxide",
-      "release_count": 38,
-      "release_count_zv": 38,
-      "star_count": 40961,
+      "release_count": 39,
+      "release_count_zv": 39,
+      "star_count": 40989,
       "url": "https://github.com/ajeetdsouza/zoxide"
     },
     {
@@ -4167,7 +4167,7 @@
       "name": "zsh-completions",
       "release_count": 40,
       "release_count_zv": 40,
-      "star_count": 7925,
+      "star_count": 7926,
       "url": "https://github.com/zsh-users/zsh-completions"
     }
   ]
